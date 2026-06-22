@@ -1,0 +1,537 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Lumen Point — Websites &amp; AI Automation for Modern Businesses</title>
+  <meta name="description" content="Lumen Point builds premium business websites and AI-powered automation — WhatsApp bots and AI voice receptionists — for clinics, salons, gyms, and local businesses in India and the US." />
+  <meta name="robots" content="index, follow" />
+  <meta property="og:title" content="Lumen Point — Websites &amp; AI Automation" />
+  <meta property="og:description" content="Never miss another lead or appointment. Let AI run your front desk — websites, WhatsApp automation, and AI voice calls." />
+  <meta property="og:type" content="website" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet" />
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <header class="navbar" id="navbar" role="banner">
+    <div class="container navbar__inner">
+      <a href="#hero" class="navbar__logo" aria-label="Lumen Point Home">
+        <span class="logo-icon" aria-hidden="true">
+          <svg width="32" height="32" viewBox="0 0 28 28" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <circle cx="14" cy="14" r="13" stroke="url(#lg1)" stroke-width="1.5"/>
+            <circle cx="14" cy="14" r="6" fill="url(#lg2)" opacity="0.9"/>
+            <circle cx="14" cy="14" r="2.5" fill="#fff"/>
+            <defs>
+              <linearGradient id="lg1" x1="0" y1="0" x2="28" y2="28" gradientUnits="userSpaceOnUse">
+                <stop stop-color="#22D3EE"/>
+                <stop offset="1" stop-color="#8B5CF6"/>
+              </linearGradient>
+              <linearGradient id="lg2" x1="8" y1="8" x2="20" y2="20" gradientUnits="userSpaceOnUse">
+                <stop stop-color="#06B6D4"/>
+                <stop offset="1" stop-color="#8B5CF6"/>
+              </linearGradient>
+            </defs>
+          </svg>
+        </span>
+        <span class="logo-text">lumen<span class="logo-accent">point</span></span>
+      </a>
+
+      <nav class="navbar__nav" aria-label="Primary navigation">
+        <a href="#services" class="nav-link">Services</a>
+        <a href="#process" class="nav-link">Process</a>
+        <a href="#about" class="nav-link">About</a>
+        <a href="#contact" class="nav-link">Contact</a>
+      </nav>
+
+      <a href="#contact" class="btn btn--outline navbar__cta" id="navbar-cta">Get in Touch</a>
+
+      <button class="navbar__burger" id="navbar-burger" aria-label="Open navigation menu" aria-expanded="false" aria-controls="mobile-nav">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+
+    <div class="mobile-nav" id="mobile-nav" aria-hidden="true">
+      <nav class="mobile-nav__links" aria-label="Mobile navigation">
+        <a href="#services" class="nav-link mobile-link">Services</a>
+        <a href="#process" class="nav-link mobile-link">Process</a>
+        <a href="#about" class="nav-link mobile-link">About</a>
+        <a href="#contact" class="nav-link mobile-link">Contact</a>
+        <a href="#contact" class="btn btn--primary mobile-link-cta">Get in Touch</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero section" id="hero" aria-labelledby="hero-heading">
+      <div class="hero__bg" id="hero-canvas-container" aria-hidden="true"></div>
+
+      <div class="container hero__content">
+        <h1 class="hero__headline reveal-item" id="hero-heading" style="margin-top: 24px;">
+          Never miss another<br class="br-md" />
+          <span class="gradient-text">lead or appointment</span><br />
+          — let AI run your&nbsp;front&nbsp;desk.
+        </h1>
+
+        <p class="hero__sub reveal-item">
+          Premium business websites · AI WhatsApp automation · AI voice call receptionists
+        </p>
+
+        <div class="hero__actions reveal-item">
+          <a href="#contact" class="btn btn--primary btn--lg" id="hero-cta-primary">Book a Free Consult</a>
+          <a href="#services" class="btn btn--ghost btn--lg" id="hero-cta-secondary">See What We Build</a>
+        </div>
+
+        <div class="hero__marquee reveal-item" aria-label="Target industries">
+          <div class="marquee-track">
+            <div class="marquee-content">
+              <span>Healthcare &amp; Clinics</span>
+              <span class="marquee-dot"></span>
+              <span>Dental Practices</span>
+              <span class="marquee-dot"></span>
+              <span>Salons &amp; Spas</span>
+              <span class="marquee-dot"></span>
+              <span>Gyms &amp; Fitness</span>
+              <span class="marquee-dot"></span>
+              <span>Real Estate Agents</span>
+              <span class="marquee-dot"></span>
+              <span>Local Home Services</span>
+              <span class="marquee-dot"></span>
+              <span>B2B Operations</span>
+              <span class="marquee-dot"></span>
+            </div>
+            <div class="marquee-content" aria-hidden="true">
+              <span>Healthcare &amp; Clinics</span>
+              <span class="marquee-dot"></span>
+              <span>Dental Practices</span>
+              <span class="marquee-dot"></span>
+              <span>Salons &amp; Spas</span>
+              <span class="marquee-dot"></span>
+              <span>Gyms &amp; Fitness</span>
+              <span class="marquee-dot"></span>
+              <span>Real Estate Agents</span>
+              <span class="marquee-dot"></span>
+              <span>Local Home Services</span>
+              <span class="marquee-dot"></span>
+              <span>B2B Operations</span>
+              <span class="marquee-dot"></span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="hero__scroll-hint" aria-hidden="true">
+        <div class="scroll-line"></div>
+      </div>
+    </section>
+
+    <div class="divider-angle divider-angle--to-surface" aria-hidden="true">
+      <svg viewBox="0 0 1440 80" fill="none" xmlns="http://www.w3.org/2000/svg" preserveAspectRatio="none">
+        <path d="M0 80L1440 0V80H0Z" fill="#0D1117" />
+        <path d="M0 80L1440 0" stroke="url(#divGrad1)" stroke-width="2" />
+        <defs>
+          <linearGradient id="divGrad1" x1="0%" y1="100%" x2="100%" y2="0%">
+            <stop offset="0%" stop-color="#22D3EE" stop-opacity="0.6" />
+            <stop offset="100%" stop-color="#8B5CF6" stop-opacity="0" />
+          </linearGradient>
+        </defs>
+      </svg>
+    </div>
+
+    <section class="services section" id="services" aria-labelledby="services-heading">
+      <div class="container">
+        <div class="section-label reveal-item">What We Build</div>
+        <h2 class="section-heading reveal-item" id="services-heading">
+          Three offerings. One&nbsp;seamless&nbsp;experience.
+        </h2>
+        <p class="section-sub reveal-item">
+          Every service is built for one outcome: more revenue captured automatically, with less work on your end.
+        </p>
+
+        <div class="services__grid">
+
+          <article class="service-card reveal-item" aria-labelledby="svc-web-heading">
+            <div class="service-card__icon" aria-hidden="true">
+              <svg width="28" height="28" viewBox="0 0 28 28" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <rect x="3" y="4" width="22" height="16" rx="2.5" stroke="#22D3EE" stroke-width="1.6"/>
+                <path d="M8 24h12M14 20v4" stroke="#22D3EE" stroke-width="1.6" stroke-linecap="round"/>
+                <path d="M7 10h2.5M7 13.5h7M7 7h14" stroke="#22D3EE" stroke-width="1.3" stroke-linecap="round" opacity=".6"/>
+              </svg>
+            </div>
+            <h3 class="service-card__title" id="svc-web-heading">Premium Business Websites</h3>
+            <p class="service-card__desc">
+              Fast, polished, conversion-focused websites that establish credibility and turn visitors into booked appointments or qualified enquiries.
+            </p>
+            <ul class="service-card__bullets" aria-label="Website service benefits">
+              <li>
+                <span class="bullet-check" aria-hidden="true">✦</span>
+                Designed to convert — not just to look good
+              </li>
+              <li>
+                <span class="bullet-check" aria-hidden="true">✦</span>
+                Mobile-first, SEO-optimised from day one
+              </li>
+              <li>
+                <span class="bullet-check" aria-hidden="true">✦</span>
+                Fast handoff — typically live in under 2 weeks
+              </li>
+            </ul>
+          </article>
+
+          <article class="service-card service-card--featured reveal-item" aria-labelledby="svc-wa-heading">
+            <div class="service-card__badge">Most Popular</div>
+            <div class="service-card__icon" aria-hidden="true">
+              <svg width="28" height="28" viewBox="0 0 28 28" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <path d="M14 3C8.477 3 4 7.477 4 13c0 1.9.524 3.676 1.44 5.19L4 24l5.96-1.41A9.96 9.96 0 0014 23c5.523 0 10-4.477 10-10S19.523 3 14 3z" stroke="#8B5CF6" stroke-width="1.6" stroke-linejoin="round"/>
+                <path d="M10 11.5c0-.28.22-.5.5-.5h7c.28 0 .5.22.5.5v0c0 .28-.22.5-.5.5h-7a.5.5 0 01-.5-.5v0zM10 15c0-.28.22-.5.5-.5h4c.28 0 .5.22.5.5v0c0 .28-.22.5-.5.5h-4a.5.5 0 01-.5-.5v0z" fill="#8B5CF6" opacity=".8"/>
+              </svg>
+            </div>
+            <h3 class="service-card__title" id="svc-wa-heading">AI WhatsApp Automation</h3>
+            <p class="service-card__desc">
+              An intelligent WhatsApp agent that handles inbound messages 24/7 — qualifying leads, answering FAQs, and booking appointments automatically.
+            </p>
+            <ul class="service-card__bullets" aria-label="WhatsApp automation benefits">
+              <li>
+                <span class="bullet-check" aria-hidden="true">✦</span>
+                Instant responses around the clock — no staff required
+              </li>
+              <li>
+                <span class="bullet-check" aria-hidden="true">✦</span>
+                Captures and qualifies leads before they go cold
+              </li>
+              <li>
+                <span class="bullet-check" aria-hidden="true">✦</span>
+                Integrated with your calendar and CRM
+              </li>
+            </ul>
+          </article>
+
+          <article class="service-card reveal-item" aria-labelledby="svc-voice-heading">
+            <div class="service-card__icon" aria-hidden="true">
+              <svg width="28" height="28" viewBox="0 0 28 28" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <path d="M9.5 4A5.5 5.5 0 015 9.5C5 17.508 10.492 23 18.5 23A5.5 5.5 0 0024 17.5v-1.618a1 1 0 00-.553-.894l-3.618-1.81a1 1 0 00-1.302.295l-1.156 1.66a.75.75 0 01-.917.25c-2.065-.98-3.857-2.772-4.836-4.837a.75.75 0 01.25-.917l1.66-1.156a1 1 0 00.294-1.302L12.012 4.553A1 1 0 0011.118 4H9.5z" stroke="#22D3EE" stroke-width="1.6" stroke-linejoin="round"/>
+              </svg>
+            </div>
+            <h3 class="service-card__title" id="svc-voice-heading">AI Voice Call Automation</h3>
+            <p class="service-card__desc">
+              A lifelike AI receptionist that answers every incoming call — books appointments, responds to common questions, and never puts a patient or client on hold.
+            </p>
+            <ul class="service-card__bullets" aria-label="Voice automation benefits">
+              <li>
+                <span class="bullet-check" aria-hidden="true">✦</span>
+                Live calendar integration — books real slots in real time
+              </li>
+              <li>
+                <span class="bullet-check" aria-hidden="true">✦</span>
+                Handles FAQs, hours, directions, and more
+              </li>
+              <li>
+                <span class="bullet-check" aria-hidden="true">✦</span>
+                Zero missed calls, zero hold music, zero frustration
+              </li>
+            </ul>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <div class="divider-angle divider-angle--to-base" aria-hidden="true">
+      <svg viewBox="0 0 1440 80" fill="none" xmlns="http://www.w3.org/2000/svg" preserveAspectRatio="none">
+        <path d="M0 0L1440 80V0H0Z" fill="#0D1117" />
+        <path d="M0 0L1440 80" stroke="url(#divGrad2)" stroke-width="2" />
+        <defs>
+          <linearGradient id="divGrad2" x1="0%" y1="0%" x2="100%" y2="100%">
+            <stop offset="0%" stop-color="#8B5CF6" stop-opacity="0.6" />
+            <stop offset="100%" stop-color="#22D3EE" stop-opacity="0" />
+          </linearGradient>
+        </defs>
+      </svg>
+    </div>
+
+    <section class="process section" id="process" aria-labelledby="process-heading">
+      <div class="container">
+        <div class="section-label reveal-item">How It Works</div>
+        <h2 class="section-heading reveal-item" id="process-heading">
+          From first call to live&nbsp;automation — in&nbsp;days, not months.
+        </h2>
+
+        <div class="process__steps">
+
+          <div class="process-step reveal-item">
+            <div class="step-number" aria-hidden="true">01</div>
+            <div class="step-body">
+              <h3 class="step-title">Discovery Call</h3>
+              <p class="step-desc">We learn your business, your current workflow, and exactly where revenue is being lost — calls, messages, or follow-up gaps.</p>
+            </div>
+          </div>
+
+          <div class="process-connector" aria-hidden="true"></div>
+
+          <div class="process-step reveal-item">
+            <div class="step-number" aria-hidden="true">02</div>
+            <div class="step-body">
+              <h3 class="step-title">Build &amp; Integrate</h3>
+              <p class="step-desc">We configure and test your AI agent or website against your real systems — calendar, messaging, phone — before anything goes live.</p>
+            </div>
+          </div>
+
+          <div class="process-connector" aria-hidden="true"></div>
+
+          <div class="process-step reveal-item">
+            <div class="step-number" aria-hidden="true">03</div>
+            <div class="step-body">
+              <h3 class="step-title">Launch</h3>
+              <p class="step-desc">We go live with a phased rollout and stay on-call during the first week to make sure everything runs exactly as expected.</p>
+            </div>
+          </div>
+
+          <div class="process-connector" aria-hidden="true"></div>
+
+          <div class="process-step reveal-item">
+            <div class="step-number" aria-hidden="true">04</div>
+            <div class="step-body">
+              <h3 class="step-title">Ongoing Support</h3>
+              <p class="step-desc">We monitor, refine, and improve your automation on an ongoing basis — so performance compounds over time, not stagnates.</p>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <section class="why-us section" id="why-us" aria-labelledby="why-heading">
+      <div class="container">
+        <div class="section-label reveal-item">Why Lumen Point</div>
+        <h2 class="section-heading reveal-item" id="why-heading">
+          Built for real businesses.<br />Proven in real&nbsp;environments.
+        </h2>
+
+        <div class="why-us__grid">
+
+          <div class="why-card reveal-item">
+            <div class="why-card__icon" aria-hidden="true">
+              <svg width="22" height="22" viewBox="0 0 22 22" fill="none">
+                <path d="M11 2L3 6v5c0 5 3.6 9.3 8 10.3C15.4 20.3 19 16 19 11V6L11 2z" stroke="#22D3EE" stroke-width="1.5" stroke-linejoin="round"/>
+                <path d="M7.5 11l2.5 2.5L15 8.5" stroke="#22D3EE" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+              </svg>
+            </div>
+            <h3 class="why-card__title">Battle-tested in production</h3>
+            <p class="why-card__desc">Our AI voice agent isn't a prototype — it's live at a real clinic, handling real patient calls every day. That's our bar for "ready to ship."</p>
+          </div>
+
+          <div class="why-card reveal-item">
+            <div class="why-card__icon" aria-hidden="true">
+              <svg width="22" height="22" viewBox="0 0 22 22" fill="none">
+                <circle cx="11" cy="11" r="9" stroke="#8B5CF6" stroke-width="1.5"/>
+                <path d="M11 6v5l3 3" stroke="#8B5CF6" stroke-width="1.5" stroke-linecap="round"/>
+              </svg>
+            </div>
+            <h3 class="why-card__title">Fast, predictable delivery</h3>
+            <p class="why-card__desc">Most projects go live in days — not months. We work fast, communicate clearly, and don't let builds drag on while your business waits.</p>
+          </div>
+
+          <div class="why-card reveal-item">
+            <div class="why-card__icon" aria-hidden="true">
+              <svg width="22" height="22" viewBox="0 0 22 22" fill="none">
+                <path d="M4 17c0-3 2-5 5-5h4c3 0 5 2 5 5" stroke="#22D3EE" stroke-width="1.5" stroke-linecap="round"/>
+                <circle cx="11" cy="8" r="4" stroke="#22D3EE" stroke-width="1.5"/>
+              </svg>
+            </div>
+            <h3 class="why-card__title">Ongoing support, always included</h3>
+            <p class="why-card__desc">We don't deliver and disappear. Every engagement includes ongoing monitoring, updates, and refinements — your automation keeps improving.</p>
+          </div>
+
+          <div class="why-card reveal-item">
+            <div class="why-card__icon" aria-hidden="true">
+              <svg width="22" height="22" viewBox="0 0 22 22" fill="none">
+                <circle cx="11" cy="11" r="9" stroke="#8B5CF6" stroke-width="1.5"/>
+                <path d="M6 11c1.2-2.4 3-4 5-4s3.8 1.6 5 4c-1.2 2.4-3 4-5 4s-3.8-1.6-5-4z" stroke="#8B5CF6" stroke-width="1.5"/>
+                <circle cx="11" cy="11" r="2" fill="#8B5CF6" opacity=".6"/>
+              </svg>
+            </div>
+            <h3 class="why-card__title">India &amp; US — one team, both markets</h3>
+            <p class="why-card__desc">We understand the regulatory, cultural, and communication nuances of both markets. Whether you're in Mumbai or Miami, we've got the context.</p>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <div class="divider-angle divider-angle--to-surface" aria-hidden="true">
+      <svg viewBox="0 0 1440 80" fill="none" xmlns="http://www.w3.org/2000/svg" preserveAspectRatio="none">
+        <path d="M0 80L1440 0V80H0Z" fill="#0D1117" />
+        <path d="M0 80L1440 0" stroke="url(#divGrad5)" stroke-width="2" />
+        <defs>
+          <linearGradient id="divGrad5" x1="0%" y1="100%" x2="100%" y2="0%">
+            <stop offset="0%" stop-color="#22D3EE" stop-opacity="0.6" />
+            <stop offset="100%" stop-color="#8B5CF6" stop-opacity="0" />
+          </linearGradient>
+        </defs>
+      </svg>
+    </div>
+
+    <section class="about section" id="about" aria-labelledby="about-heading">
+      <div class="container">
+        <div class="about__inner reveal-item">
+          <div class="section-label">About Lumen Point</div>
+          <h2 class="section-heading" id="about-heading">
+            Lean by design.<br />Personal by&nbsp;choice.
+          </h2>
+          <div class="about__body">
+            <p>
+              Lumen Point is a founder-led digital agency specialising in AI-driven automation and conversion-focused web design. We're not a large agency with account managers between you and the work — the people building your product are the same people you speak to. That means faster decisions, tighter feedback loops, and a level of accountability that larger firms simply can't match. We work exclusively with small-to-mid businesses in India and the US who understand that the right technology, implemented thoughtfully, doesn't just save time — it fundamentally changes what's possible for their business.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <div class="divider-angle divider-angle--to-base" aria-hidden="true">
+      <svg viewBox="0 0 1440 80" fill="none" xmlns="http://www.w3.org/2000/svg" preserveAspectRatio="none">
+        <path d="M0 0L1440 80V0H0Z" fill="#0D1117" />
+        <path d="M0 0L1440 80" stroke="url(#divGrad6)" stroke-width="2" />
+        <defs>
+          <linearGradient id="divGrad6" x1="0%" y1="0%" x2="100%" y2="100%">
+            <stop offset="0%" stop-color="#8B5CF6" stop-opacity="0.6" />
+            <stop offset="100%" stop-color="#22D3EE" stop-opacity="0" />
+          </linearGradient>
+        </defs>
+      </svg>
+    </div>
+
+    <section class="contact section" id="contact" aria-labelledby="contact-heading">
+      <div class="container">
+        <div class="section-label reveal-item">Get in Touch</div>
+        <h2 class="section-heading reveal-item" id="contact-heading">
+          Ready to automate&nbsp;your<br />front&nbsp;desk?
+        </h2>
+        <p class="section-sub reveal-item">
+          Book a free 30-minute consult. No sales pitch — just an honest look at what automation can do for your business.
+        </p>
+
+        <div class="contact__layout">
+          <div class="contact__info reveal-item">
+            <div class="contact-info-block">
+              <div class="contact-info-label">Email us directly</div>
+              <a href="mailto:officialadarsh05@gmail.com" class="contact-email" aria-label="Send email to lumen point">
+                officialadarsh05@gmail.com
+              </a>
+            </div>
+            <div class="contact-info-block">
+              <div class="contact-info-label">WhatsApp / Phone</div>
+              <span class="contact-phone">[ADD PHONE NUMBER]</span>
+            </div>
+            <div class="contact-info-block">
+              <div class="contact-info-label">Serving</div>
+              <span class="contact-serving">India &amp; United States</span>
+            </div>
+          </div>
+
+          <form
+            class="contact-form reveal-item"
+            id="contact-form"
+            action="mailto:officialadarsh05@gmail.com"
+            method="post"
+            enctype="text/plain"
+            aria-label="Contact form"
+            novalidate
+          >
+            <div class="form-group">
+              <label for="contact-name" class="form-label">Your Name</label>
+              <input
+                type="text"
+                id="contact-name"
+                name="name"
+                class="form-input"
+                placeholder="e.g. Dr. Priya Sharma"
+                required
+                autocomplete="name"
+              />
+            </div>
+            <div class="form-group">
+              <label for="contact-email" class="form-label">Email Address</label>
+              <input
+                type="email"
+                id="contact-email"
+                name="email"
+                class="form-input"
+                placeholder="you@yourpractice.com"
+                required
+                autocomplete="email"
+              />
+            </div>
+            <div class="form-group">
+              <label for="contact-message" class="form-label">Tell us about your business</label>
+              <textarea
+                id="contact-message"
+                name="message"
+                class="form-input form-textarea"
+                rows="5"
+                placeholder="What type of business do you run? What's your biggest challenge with missed calls or leads?"
+                required
+              ></textarea>
+            </div>
+            <button type="submit" class="btn btn--primary btn--lg btn--full" id="contact-submit">
+              Send Message
+              <span class="btn-arrow" aria-hidden="true">→</span>
+            </button>
+            <p class="form-disclaimer">We'll reply within one business day.</p>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer" role="contentinfo">
+    <div class="container footer__inner">
+      <div class="footer__top">
+        <a href="#hero" class="navbar__logo footer__logo" aria-label="Lumen Point Home">
+          <span class="logo-icon" aria-hidden="true">
+            <svg width="28" height="28" viewBox="0 0 28 28" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <circle cx="14" cy="14" r="13" stroke="url(#flg1)" stroke-width="1.5"/>
+              <circle cx="14" cy="14" r="6" fill="url(#flg2)" opacity="0.9"/>
+              <circle cx="14" cy="14" r="2.5" fill="#fff"/>
+              <defs>
+                <linearGradient id="flg1" x1="0" y1="0" x2="28" y2="28" gradientUnits="userSpaceOnUse">
+                  <stop stop-color="#22D3EE"/>
+                  <stop offset="1" stop-color="#8B5CF6"/>
+                </linearGradient>
+                <linearGradient id="flg2" x1="8" y1="8" x2="20" y2="20" gradientUnits="userSpaceOnUse">
+                  <stop stop-color="#06B6D4"/>
+                  <stop offset="1" stop-color="#8B5CF6"/>
+                </linearGradient>
+              </defs>
+            </svg>
+          </span>
+          <span class="logo-text">lumen<span class="logo-accent">point</span></span>
+        </a>
+        <nav class="footer__nav" aria-label="Footer navigation">
+          <a href="#services" class="footer-link">Services</a>
+          <a href="#process" class="footer-link">Process</a>
+          <a href="#about" class="footer-link">About</a>
+          <a href="#contact" class="footer-link">Contact</a>
+        </nav>
+      </div>
+      <div class="footer__bottom">
+        <div class="footer__bottom-left">
+          <span>&copy; <span id="current-year"></span> Lumen Point. All rights reserved.</span>
+          <span class="footer__markets">Serving India &amp; United States</span>
+        </div>
+        <div class="footer__bottom-right">
+          <a href="mailto:officialadarsh05@gmail.com" class="footer-link">officialadarsh05@gmail.com</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="hero-3d.js"></script>
+  <script src="main.js"></script>
+</body>
+</html>
