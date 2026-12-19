@@ -1,537 +1,415 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Lumens Point — Websites &amp; AI Automation for Modern Businesses</title>
-  <meta name="description" content="Lumens Point builds premium business websites and AI-powered automation — WhatsApp bots and AI voice receptionists — for clinics, salons, gyms, and local businesses in India and the US." />
-  <meta name="robots" content="index, follow" />
-  <meta property="og:title" content="Lumens Point — Websites &amp; AI Automation" />
-  <meta property="og:description" content="Never miss another lead or appointment. Let AI run your front desk — websites, WhatsApp automation, and AI voice calls." />
-  <meta property="og:type" content="website" />
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Lumens Point — Websites & AI Automation for Modern Businesses</title>
+<meta name="description" content="Lumens Point builds premium business websites and AI-powered automation — WhatsApp bots and AI voice receptionists — for clinics, salons, gyms, and local businesses in India and the US.">
+<meta property="og:title" content="Lumens Point — Websites & AI Automation">
+<meta property="og:description" content="Never miss another lead or appointment. Let AI run your front desk — websites, WhatsApp automation, and AI voice calls.">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600&family=Instrument+Serif:ital@0;1&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#F4F5F3;--ink:#18212B;--mute:#566170;--line:#D5DAD5;--navy:#0F1C2E;--gold:#B8924A;--serif:"Instrument Serif",Georgia,"Times New Roman",serif;--sans:"Instrument Sans",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:72px}
+body{background:var(--bg);color:var(--ink);font:400 1.0625rem/1.65 var(--sans);-webkit-font-smoothing:antialiased}
+a{color:inherit}
+:focus-visible{outline:2px solid var(--gold);outline-offset:3px}
+.wrap{max-width:1120px;margin:0 auto;padding:0 24px}
+.sec{padding:clamp(72px,10vw,128px) 0}
+h1,h2,h3{font-family:var(--serif);font-weight:400;letter-spacing:-.015em}
+h1{font-size:clamp(2.7rem,7.2vw,5.4rem);line-height:1.04;max-width:15ch}
+h2{font-size:clamp(2rem,4.4vw,3.2rem);line-height:1.1;max-width:20ch}
+h3{font-size:1.65rem;line-height:1.2}
+p{max-width:62ch}
+.lede{font-size:1.25rem;color:var(--mute);margin-top:28px;max-width:46ch}
+.sub{color:var(--mute);margin-top:18px}
 
-  <link rel="preconnect" href="https://fonts.googleapis.com" />
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet" />
+/* nav */
+.nav{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:1px solid var(--line)}
+.nav .wrap{display:flex;align-items:center;justify-content:space-between;height:68px}
+.logo{font-family:var(--serif);font-size:1.6rem;text-decoration:none;letter-spacing:-.01em}
+.links{display:flex;gap:32px;align-items:center;font-size:.95rem}
+.links a{text-decoration:none;color:var(--mute);transition:color .2s}
+.links a:hover{color:var(--ink)}
+.btn{display:inline-block;font:500 1rem var(--sans);text-decoration:none;padding:14px 26px;border:1px solid var(--navy);background:var(--navy);color:#fff;cursor:pointer;transition:background .2s,color .2s}
+.btn:hover{background:#fff;color:var(--navy)}
+.btn.ghost{background:transparent;color:var(--ink)}
+.btn.ghost:hover{background:var(--navy);color:#fff}
+.links .btn{padding:10px 20px;color:#fff;font-size:.95rem}
+.links .btn:hover{color:var(--navy)}
 
-  <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+/* hero */
+.hero{padding:clamp(80px,12vw,168px) 0 clamp(64px,8vw,104px)}
+.rule{width:56px;height:2px;background:var(--gold);margin-bottom:36px}
+.actions{display:flex;gap:14px;flex-wrap:wrap;margin-top:44px}
+.fit{margin-top:clamp(56px,8vw,96px);padding-top:24px;border-top:1px solid var(--line);color:var(--mute);font-size:.98rem;max-width:none}
 
-  <link rel="stylesheet" href="style.css" />
+/* services */
+.head{margin-bottom:clamp(40px,6vw,72px)}
+.three{display:grid;grid-template-columns:repeat(3,1fr)}
+.svc{padding:32px 32px 8px 0;border-top:1px solid var(--ink)}
+.svc+.svc{padding-left:32px;border-left:1px solid var(--line)}
+.svc p{color:var(--mute);margin:14px 0 22px}
+.svc ul{list-style:none}
+.svc li{padding:10px 0 10px 22px;border-top:1px solid var(--line);font-size:.98rem;position:relative}
+.svc li::before{content:"";position:absolute;left:0;top:1.35em;width:10px;height:1px;background:var(--gold)}
+.tag{font:500 .8rem var(--sans);color:var(--gold);margin-left:10px;vertical-align:middle}
+
+/* process */
+.steps{list-style:none;border-top:1px solid var(--ink)}
+.steps li{display:grid;grid-template-columns:90px 1fr 1.3fr;gap:24px;padding:32px 0;border-bottom:1px solid var(--line);align-items:baseline}
+.n{font-family:var(--serif);font-size:2rem;color:var(--gold)}
+.steps p{color:var(--mute)}
+
+/* why */
+.why{display:grid;grid-template-columns:1fr 1fr;gap:0 64px}
+.why div{padding:28px 0;border-top:1px solid var(--line)}
+.why p{color:var(--mute);margin-top:10px}
+
+/* about */
+.about{background:#E9ECE8}
+.about p{font-family:var(--serif);font-size:clamp(1.4rem,2.6vw,1.9rem);line-height:1.4;max-width:34em;letter-spacing:-.005em}
+
+/* contact */
+.contact{background:var(--navy);color:#E9EDF2}
+.contact h2{color:#fff}
+.contact .sub{color:#A9B5C4}
+.cols{display:grid;grid-template-columns:1fr 1.15fr;gap:clamp(40px,7vw,96px)}
+.info{margin-top:40px}
+.info dt{color:#A9B5C4;font-size:.9rem;margin-top:22px}
+.info dd{font-size:1.1rem}
+.info a{text-decoration:none;border-bottom:1px solid var(--gold)}
+form{display:grid;gap:22px}
+label{display:grid;gap:8px;font-size:.92rem;color:#A9B5C4}
+input,select,textarea{font:400 1rem var(--sans);color:#fff;background:transparent;border:0;border-bottom:1px solid #4A5A70;padding:10px 0;border-radius:0;width:100%}
+select option{color:#18212B}
+textarea{min-height:96px;resize:vertical}
+input:focus,select:focus,textarea:focus{outline:0;border-bottom-color:var(--gold)}
+form .btn{background:var(--gold);border-color:var(--gold);color:var(--navy);justify-self:start;font-weight:600}
+form .btn:hover{background:#fff;border-color:#fff}
+.note{font-size:.92rem;color:#A9B5C4;min-height:1.5em}
+
+footer{background:var(--navy);color:#A9B5C4;border-top:1px solid #22344D;font-size:.9rem}
+footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;padding-top:28px;padding-bottom:28px}
+
+@media(max-width:860px){
+ .three{grid-template-columns:1fr}
+ .svc,.svc+.svc{padding:32px 0 8px;border-left:0}
+ .svc+.svc{margin-top:16px}
+ .steps li{grid-template-columns:56px 1fr;gap:8px 16px}
+ .steps p{grid-column:2}
+ .why,.cols{grid-template-columns:1fr}
+}
+@media(prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
+
+/* v2: texture, depth, mobile */
+:root{--grain:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='220' height='220'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.8' numOctaves='2' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 .09 0 0 0 0 .13 0 0 0 0 .17 0 0 0 .2 0'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");--grain-l:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='220' height='220'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.8' numOctaves='2' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 .9 0 0 0 0 .93 0 0 0 0 1 0 0 0 .14 0'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E")}
+body{background-image:var(--grain)}
+.about{background-image:var(--grain)}
+.contact{background-image:radial-gradient(620px 420px at 88% 0%,rgba(184,146,74,.25),transparent 70%),var(--grain-l)}
+.nav{background:rgba(244,245,243,.88);-webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px)}
+
+.hero{position:relative;overflow:hidden;padding:clamp(48px,8vw,112px) 0 clamp(56px,7vw,88px)}
+.hero::before{content:"";position:absolute;inset:0;background-image:linear-gradient(var(--line) 1px,transparent 1px),linear-gradient(90deg,var(--line) 1px,transparent 1px);background-size:56px 56px;opacity:.6;-webkit-mask-image:radial-gradient(ellipse 75% 85% at 78% 30%,#000 5%,transparent 75%);mask-image:radial-gradient(ellipse 75% 85% at 78% 30%,#000 5%,transparent 75%)}
+.hero::after{content:"";position:absolute;width:680px;height:680px;right:-180px;top:-220px;background:radial-gradient(circle,rgba(184,146,74,.3),transparent 65%);pointer-events:none}
+.hero .wrap{position:relative;z-index:1}
+.heroGrid{display:grid;grid-template-columns:1.1fr .9fr;gap:56px;align-items:center}
+.chat{background:#fff;border:1px solid var(--line);border-radius:20px;box-shadow:0 36px 60px -32px rgba(15,28,46,.4);overflow:hidden;max-width:420px;width:100%;justify-self:end}
+.chat-h{display:flex;align-items:center;gap:10px;padding:14px 18px;border-bottom:1px solid var(--line);font-size:.92rem;font-weight:500}
+.chat-h i{width:9px;height:9px;border-radius:50%;background:#3FA66B}
+.chat-h small{margin-left:auto;color:var(--mute);font-weight:400}
+.chat-b{display:grid;gap:10px;padding:18px;background:#F4F6F3}
+.m{max-width:84%;padding:10px 14px;border-radius:14px;font-size:.95rem;line-height:1.45}
+.m.c{background:#fff;border:1px solid var(--line);justify-self:start;border-bottom-left-radius:4px}
+.m.a{background:var(--navy);color:#fff;justify-self:end;border-bottom-right-radius:4px}
+.chat-f{display:flex;gap:8px;align-items:center;padding:13px 18px;border-top:1px solid var(--line);font-size:.86rem;color:var(--mute)}
+.ok{color:#2F7D52;font-weight:600}
+.fit{max-width:none}
+
+.three{gap:20px}
+.svc,.svc+.svc{padding:30px 28px 14px;background:rgba(255,255,255,.62);border:1px solid var(--line);border-top:2px solid var(--gold)}
+.svc+.svc{margin-top:0}
+.steps{border-top:0}
+.steps li{padding:26px 0}
+.n{width:46px;height:46px;border:1px solid var(--gold);border-radius:50%;display:grid;place-items:center;font-size:1.4rem;color:var(--ink)}
+.why{gap:20px}
+.why div{padding:28px;background:rgba(255,255,255,.55);border:1px solid var(--line)}
+
+@media(max-width:860px){
+ .wrap{padding:0 20px}
+ .heroGrid{grid-template-columns:1fr;gap:40px}
+ .chat{justify-self:stretch;max-width:none}
+ .hero::after{width:380px;height:380px;right:-120px;top:-120px}
+ .hero::before{background-size:40px 40px}
+ .three,.why{grid-template-columns:1fr}
+ .svc,.svc+.svc{padding:26px 22px 10px}
+ .why div{padding:24px 22px}
+ .steps li{grid-template-columns:46px 1fr;gap:6px 16px;padding:22px 0}
+ .steps li h3{align-self:center}
+ .steps p{grid-column:1/-1}
+}
+@media(max-width:600px){
+ html{scroll-padding-top:64px}
+ body{font-size:1rem}
+ .logo{font-size:1.4rem}
+ .sec{padding:56px 0}
+ h1{font-size:clamp(2.35rem,11vw,3rem);max-width:none}
+ h2{font-size:clamp(1.8rem,8vw,2.3rem);max-width:none}
+ h3{font-size:1.4rem}
+ .lede{font-size:1.1rem;margin-top:20px}
+ .actions{margin-top:30px}
+ .actions .btn{width:100%;text-align:center}
+ .tag{display:block;margin:6px 0 0}
+ .about p{font-size:1.3rem}
+ .info dd{font-size:1.02rem;word-break:break-word}
+ form .btn{width:100%;text-align:center}
+ footer .wrap{flex-direction:column}
+}
+
+/* v3: navbar */
+html{scroll-padding-top:92px}
+.nav{background:none;border:0;-webkit-backdrop-filter:none;backdrop-filter:none;padding:14px 0 0}
+.nav .wrap{display:block;height:auto;position:relative}
+.bar{display:flex;align-items:center;justify-content:space-between;gap:24px;height:62px;padding:0 10px 0 22px;background:rgba(255,255,255,.72);-webkit-backdrop-filter:blur(14px) saturate(1.4);backdrop-filter:blur(14px) saturate(1.4);border:1px solid var(--line);border-radius:999px;box-shadow:0 10px 30px -18px rgba(15,28,46,.35);transition:box-shadow .25s,background .25s}
+.nav.stuck .bar{background:rgba(255,255,255,.92);box-shadow:0 16px 34px -16px rgba(15,28,46,.45)}
+.logo{display:flex;align-items:center;gap:10px;font-size:1.5rem;line-height:1}
+.mark{width:14px;height:14px;border-radius:50%;background:radial-gradient(circle at 35% 35%,#E8CE90,var(--gold) 55%,#8C6A2C);box-shadow:0 0 0 4px rgba(184,146,74,.18),0 0 16px rgba(184,146,74,.6)}
+.links{display:flex;gap:4px}
+.links a{padding:8px 16px;border-radius:999px;font-size:.95rem;color:var(--mute);text-decoration:none;transition:color .2s,background .2s}
+.links a:hover{color:var(--ink);background:rgba(24,33,43,.05)}
+.links a.on{color:var(--ink);background:rgba(184,146,74,.16)}
+.side{display:flex;align-items:center;gap:18px}
+.wa{display:flex;align-items:center;gap:8px;font-size:.92rem;color:var(--mute);text-decoration:none}
+.wa:hover{color:var(--ink)}
+.wa i{width:8px;height:8px;border-radius:50%;background:#3FA66B;box-shadow:0 0 0 3px rgba(63,166,107,.22)}
+.bar .btn{padding:11px 22px;border-radius:999px;font-size:.95rem}
+.burger,.mcta{display:none}
+@media(max-width:1000px){.wa{display:none}}
+@media(max-width:860px){
+ .nav{padding-top:10px}
+ .bar{height:56px;padding:0 8px 0 18px;border-radius:18px}
+ .bar .btn{display:none}
+ .burger{display:grid;place-content:center;gap:6px;width:42px;height:42px;border:1px solid var(--line);border-radius:12px;background:#fff;cursor:pointer}
+ .burger span{display:block;width:18px;height:1.5px;background:var(--ink);transition:transform .25s}
+ .nav.open .burger span:first-child{transform:translateY(3.75px) rotate(45deg)}
+ .nav.open .burger span:last-child{transform:translateY(-3.75px) rotate(-45deg)}
+ .links{display:none;position:absolute;left:20px;right:20px;top:calc(100% + 8px);flex-direction:column;align-items:stretch;gap:2px;padding:10px;background:rgba(255,255,255,.97);border:1px solid var(--line);border-radius:18px;box-shadow:0 24px 40px -20px rgba(15,28,46,.4)}
+ .nav.open .links{display:flex}
+ .links a{padding:14px 16px;font-size:1.05rem;border-radius:12px}
+ .links a.mcta{display:block;text-align:center;margin-top:6px;color:#fff;background:var(--navy)}
+}
+
+/* v4: liquid glass nav */
+:root{--glass:linear-gradient(180deg,rgba(255,255,255,.6) 0%,rgba(255,255,255,0) 50%),linear-gradient(135deg,rgba(255,255,255,.38),rgba(255,255,255,.1));--glass-edge:inset 0 1px 0 rgba(255,255,255,.95),inset 0 -1px 0 rgba(255,255,255,.3),inset 0 0 22px rgba(255,255,255,.28),0 14px 34px -14px rgba(15,28,46,.32),0 2px 6px rgba(15,28,46,.05)}
+.bar{background:var(--glass);-webkit-backdrop-filter:blur(22px) saturate(1.9) brightness(1.04);backdrop-filter:blur(22px) saturate(1.9) brightness(1.04);border:1px solid rgba(255,255,255,.7);box-shadow:var(--glass-edge)}
+.nav.stuck .bar{background:var(--glass);box-shadow:var(--glass-edge)}
+.burger{background:rgba(255,255,255,.5);border-color:rgba(255,255,255,.7)}
+.logo,.wa{transition:color .25s}
+.nav.dark .bar{background:linear-gradient(180deg,rgba(255,255,255,.22),rgba(255,255,255,0) 50%),linear-gradient(135deg,rgba(255,255,255,.14),rgba(255,255,255,.04));border-color:rgba(255,255,255,.25);box-shadow:inset 0 1px 0 rgba(255,255,255,.4),inset 0 0 22px rgba(255,255,255,.06),0 14px 34px -14px rgba(0,0,0,.55)}
+.nav.dark .logo,.nav.dark .links a,.nav.dark .wa{color:#E9EDF2}
+.nav.dark .links a:hover{background:rgba(255,255,255,.12);color:#fff}
+.nav.dark .links a.on{background:rgba(184,146,74,.32);color:#fff}
+.nav.dark .bar .btn{background:var(--gold);border-color:var(--gold);color:var(--navy)}
+.nav.dark .burger{background:rgba(255,255,255,.14);border-color:rgba(255,255,255,.28)}
+.nav.dark .burger span{background:#fff}
+@media(max-width:860px){
+ .links{background:rgba(255,255,255,.84);-webkit-backdrop-filter:blur(24px) saturate(1.8);backdrop-filter:blur(24px) saturate(1.8);border-color:rgba(255,255,255,.8);box-shadow:inset 0 1px 0 rgba(255,255,255,.95),0 24px 40px -20px rgba(15,28,46,.4)}
+ .nav.dark .links{background:rgba(15,28,46,.82);border-color:rgba(255,255,255,.2);box-shadow:inset 0 1px 0 rgba(255,255,255,.25),0 24px 40px -20px rgba(0,0,0,.6)}
+ .nav.dark .links a.mcta{background:var(--gold);color:var(--navy)}
+}
+
+/* v5: glass +50% */
+:root{--glass:linear-gradient(180deg,rgba(255,255,255,.5) 0%,rgba(255,255,255,0) 45%),linear-gradient(115deg,rgba(255,255,255,0) 25%,rgba(255,255,255,.3) 42%,rgba(255,255,255,0) 58%),linear-gradient(135deg,rgba(255,255,255,.22),rgba(255,255,255,.04));--glass-edge:inset 0 1.5px 0 #fff,inset 0 -1px 0 rgba(255,255,255,.4),inset 0 0 30px rgba(255,255,255,.4),0 18px 40px -14px rgba(15,28,46,.34),0 2px 8px rgba(15,28,46,.06)}
+.bar{-webkit-backdrop-filter:blur(32px) saturate(2.4) brightness(1.08);backdrop-filter:blur(32px) saturate(2.4) brightness(1.08);border-color:rgba(255,255,255,.85)}
+.burger{background:rgba(255,255,255,.35)}
+.nav.dark .bar{background:linear-gradient(180deg,rgba(255,255,255,.2),rgba(255,255,255,0) 45%),linear-gradient(115deg,rgba(255,255,255,0) 25%,rgba(255,255,255,.12) 42%,rgba(255,255,255,0) 58%),linear-gradient(135deg,rgba(255,255,255,.08),rgba(255,255,255,.02));border-color:rgba(255,255,255,.32);box-shadow:inset 0 1.5px 0 rgba(255,255,255,.5),inset 0 0 30px rgba(255,255,255,.08),0 18px 40px -14px rgba(0,0,0,.55)}
+@media(max-width:860px){
+ .links{background:rgba(255,255,255,.7);-webkit-backdrop-filter:blur(30px) saturate(2.2);backdrop-filter:blur(30px) saturate(2.2)}
+ .nav.dark .links{background:rgba(15,28,46,.7)}
+}
+</style>
 </head>
 <body>
 
-  <header class="navbar" id="navbar" role="banner">
-    <div class="container navbar__inner">
-      <a href="#hero" class="navbar__logo" aria-label="Lumens Point Home">
-        <span class="logo-icon" aria-hidden="true">
-          <svg width="32" height="32" viewBox="0 0 28 28" fill="none" xmlns="http://www.w3.org/2000/svg">
-            <circle cx="14" cy="14" r="13" stroke="url(#lg1)" stroke-width="1.5"/>
-            <circle cx="14" cy="14" r="6" fill="url(#lg2)" opacity="0.9"/>
-            <circle cx="14" cy="14" r="2.5" fill="#fff"/>
-            <defs>
-              <linearGradient id="lg1" x1="0" y1="0" x2="28" y2="28" gradientUnits="userSpaceOnUse">
-                <stop stop-color="#22D3EE"/>
-                <stop offset="1" stop-color="#8B5CF6"/>
-              </linearGradient>
-              <linearGradient id="lg2" x1="8" y1="8" x2="20" y2="20" gradientUnits="userSpaceOnUse">
-                <stop stop-color="#06B6D4"/>
-                <stop offset="1" stop-color="#8B5CF6"/>
-              </linearGradient>
-            </defs>
-          </svg>
-        </span>
-        <span class="logo-text">Lumens<span class="logo-accent">point</span></span>
-      </a>
+<header class="nav" id="nav">
+ <div class="wrap">
+  <div class="bar">
+   <a class="logo" href="#top"><span class="mark" aria-hidden="true"></span>Lumens Point</a>
+   <nav class="links" id="menu" aria-label="Main">
+    <a href="#services">Services</a>
+    <a href="#process">Process</a>
+    <a href="#about">About</a>
+    <a href="#contact">Contact</a>
+    <a class="btn mcta" href="#contact">Book a free consult</a>
+   </nav>
+   <div class="side">
+    <a class="wa" href="https://wa.me/918591075068"><i></i>Chat on WhatsApp</a>
+    <a class="btn" href="#contact">Book a consult</a>
+    <button class="burger" type="button" aria-label="Menu" aria-expanded="false" aria-controls="menu"><span></span><span></span></button>
+   </div>
+  </div>
+ </div>
+</header>
 
-      <nav class="navbar__nav" aria-label="Primary navigation">
-        <a href="#services" class="nav-link">Services</a>
-        <a href="#process" class="nav-link">Process</a>
-        <a href="#about" class="nav-link">About</a>
-        <a href="#contact" class="nav-link">Contact</a>
-      </nav>
-
-      <a href="#contact" class="btn btn--outline navbar__cta" id="navbar-cta">Get in Touch</a>
-
-      <button class="navbar__burger" id="navbar-burger" aria-label="Open navigation menu" aria-expanded="false" aria-controls="mobile-nav">
-        <span></span><span></span><span></span>
-      </button>
+<main id="top">
+ <section class="hero">
+  <div class="wrap">
+   <div class="heroGrid">
+    <div>
+     <div class="rule"></div>
+     <h1>Never miss another lead or appointment.</h1>
+     <p class="lede">Let AI run your front desk. Websites, WhatsApp automation and voice receptionists for businesses that live on bookings.</p>
+     <div class="actions">
+      <a class="btn" href="#contact">Book a free consult</a>
+      <a class="btn ghost" href="#services">See what we build</a>
+     </div>
     </div>
-
-    <div class="mobile-nav" id="mobile-nav" aria-hidden="true">
-      <nav class="mobile-nav__links" aria-label="Mobile navigation">
-        <a href="#services" class="nav-link mobile-link">Services</a>
-        <a href="#process" class="nav-link mobile-link">Process</a>
-        <a href="#about" class="nav-link mobile-link">About</a>
-        <a href="#contact" class="nav-link mobile-link">Contact</a>
-        <a href="#contact" class="btn btn--primary mobile-link-cta">Get in Touch</a>
-      </nav>
+    <div class="chat" aria-label="Example WhatsApp conversation">
+     <div class="chat-h"><i></i>Your clinic on WhatsApp<small>Example</small></div>
+     <div class="chat-b">
+      <div class="m c">Hi, do you have a slot for a check-up tomorrow?</div>
+      <div class="m a">Hi! Yes, 11:30 am or 4:00 pm are open. Which works for you?</div>
+      <div class="m c">4 pm please</div>
+      <div class="m a">Booked for tomorrow, 4:00 pm. I’ll send a reminder before you come in.</div>
+     </div>
+     <div class="chat-f"><span class="ok">✓</span> Booked automatically at 11:42 pm, no staff needed</div>
     </div>
-  </header>
+   </div>
+   <p class="fit">Built for clinics, dental practices, salons and spas, gyms, real estate agents, home services and B2B operations.</p>
+  </div>
+ </section>
 
-  <main>
-    <section class="hero section" id="hero" aria-labelledby="hero-heading">
-      <div class="hero__bg" id="hero-canvas-container" aria-hidden="true"></div>
+ <section class="sec" id="services" style="padding-top:0">
+  <div class="wrap">
+   <div class="head">
+    <h2>Three services, one seamless experience.</h2>
+    <p class="sub">Every service has one goal: more revenue captured automatically, with less work on your end.</p>
+   </div>
+   <div class="three">
+    <article class="svc">
+     <h3>Premium business websites</h3>
+     <p>Fast, polished websites that build credibility and turn visitors into booked appointments or qualified enquiries.</p>
+     <ul>
+      <li>Designed to convert, not just to look good</li>
+      <li>Mobile-first and SEO-ready from day one</li>
+      <li>Typically live in under 2 weeks</li>
+     </ul>
+    </article>
+    <article class="svc">
+     <h3>AI WhatsApp automation<span class="tag">Most popular</span></h3>
+     <p>An AI agent that handles inbound WhatsApp messages 24/7. It qualifies leads, answers FAQs and books appointments.</p>
+     <ul>
+      <li>Instant replies around the clock, no extra staff</li>
+      <li>Qualifies leads before they go cold</li>
+      <li>Connects to your calendar and CRM</li>
+     </ul>
+    </article>
+    <article class="svc">
+     <h3>AI voice call automation</h3>
+     <p>A lifelike AI receptionist that answers every call, books appointments and answers common questions without hold music.</p>
+     <ul>
+      <li>Books real slots in your live calendar</li>
+      <li>Handles FAQs, hours, directions and more</li>
+      <li>No missed calls, no hold music</li>
+     </ul>
+    </article>
+   </div>
+  </div>
+ </section>
 
-      <div class="container hero__content">
-        <h1 class="hero__headline reveal-item" id="hero-heading" style="margin-top: 24px;">
-          Never miss another<br class="br-md" />
-          <span class="gradient-text">lead or appointment</span><br />
-          — let AI run your&nbsp;front&nbsp;desk.
-        </h1>
+ <section class="sec" id="process" style="padding-top:0">
+  <div class="wrap">
+   <div class="head"><h2>From first call to live automation in days, not months.</h2></div>
+   <ol class="steps">
+    <li><span class="n">1</span><h3>Discovery call</h3><p>We learn your business and workflow, and find exactly where revenue is being lost: calls, messages or follow-up gaps.</p></li>
+    <li><span class="n">2</span><h3>Build and integrate</h3><p>We build and test your AI agent or website against your real systems (calendar, messaging, phone) before anything goes live.</p></li>
+    <li><span class="n">3</span><h3>Launch</h3><p>We go live in phases and stay on call during the first week to make sure everything runs as expected.</p></li>
+    <li><span class="n">4</span><h3>Ongoing support</h3><p>We monitor, refine and improve your automation so performance keeps compounding.</p></li>
+   </ol>
+  </div>
+ </section>
 
-        <p class="hero__sub reveal-item">
-          Premium business websites · AI WhatsApp automation · AI voice call receptionists
-        </p>
+ <section class="sec" style="padding-top:0">
+  <div class="wrap">
+   <div class="head"><h2>Built for real businesses. Proven in real environments.</h2></div>
+   <div class="why">
+    <div><h3>Battle-tested in production</h3><p>Our AI voice agent isn’t a prototype. It’s live at a real clinic, handling real patient calls every day.</p></div>
+    <div><h3>Fast, predictable delivery</h3><p>Most projects go live in days. We communicate clearly and don’t let builds drag on while your business waits.</p></div>
+    <div><h3>Ongoing support, always included</h3><p>We don’t deliver and disappear. Monitoring, updates and refinements are part of every engagement.</p></div>
+    <div><h3>India and the US, one team</h3><p>We understand the regulatory, cultural and communication differences in both markets, from Mumbai to Miami.</p></div>
+   </div>
+  </div>
+ </section>
 
-        <div class="hero__actions reveal-item">
-          <a href="#contact" class="btn btn--primary btn--lg" id="hero-cta-primary">Book a Free Consult</a>
-          <a href="#services" class="btn btn--ghost btn--lg" id="hero-cta-secondary">See What We Build</a>
-        </div>
+ <section class="sec about" id="about">
+  <div class="wrap">
+   <h2 style="margin-bottom:40px">Lean by design. Personal by choice.</h2>
+   <p>Lumens Point is a founder-led agency for AI automation and conversion-focused web design. There are no account managers between you and the work: the people building your product are the people you talk to. That means faster decisions, tighter feedback and accountability a larger firm can’t match. We work with small and mid-sized businesses in India and the US that want technology to change what’s possible for them, not just save a little time.</p>
+  </div>
+ </section>
 
-        <div class="hero__marquee reveal-item" aria-label="Target industries">
-          <div class="marquee-track">
-            <div class="marquee-content">
-              <span>Healthcare &amp; Clinics</span>
-              <span class="marquee-dot"></span>
-              <span>Dental Practices</span>
-              <span class="marquee-dot"></span>
-              <span>Salons &amp; Spas</span>
-              <span class="marquee-dot"></span>
-              <span>Gyms &amp; Fitness</span>
-              <span class="marquee-dot"></span>
-              <span>Real Estate Agents</span>
-              <span class="marquee-dot"></span>
-              <span>Local Home Services</span>
-              <span class="marquee-dot"></span>
-              <span>B2B Operations</span>
-              <span class="marquee-dot"></span>
-            </div>
-            <div class="marquee-content" aria-hidden="true">
-              <span>Healthcare &amp; Clinics</span>
-              <span class="marquee-dot"></span>
-              <span>Dental Practices</span>
-              <span class="marquee-dot"></span>
-              <span>Salons &amp; Spas</span>
-              <span class="marquee-dot"></span>
-              <span>Gyms &amp; Fitness</span>
-              <span class="marquee-dot"></span>
-              <span>Real Estate Agents</span>
-              <span class="marquee-dot"></span>
-              <span>Local Home Services</span>
-              <span class="marquee-dot"></span>
-              <span>B2B Operations</span>
-              <span class="marquee-dot"></span>
-            </div>
-          </div>
-        </div>
-      </div>
+ <section class="sec contact" id="contact">
+  <div class="wrap cols">
+   <div>
+    <h2>Ready to automate your front desk?</h2>
+    <p class="sub">Book a free 30-minute consult. No sales pitch, just an honest look at what automation can do for your business.</p>
+    <dl class="info">
+     <dt>Email</dt><dd><a href="mailto:Lumenspoint@gmail.com">Lumenspoint@gmail.com</a></dd>
+     <dt>WhatsApp or phone</dt><dd><a href="https://wa.me/918591075068">+91 85910 75068</a></dd>
+     <dt>Serving</dt><dd>India and the United States</dd>
+    </dl>
+   </div>
+   <form id="lead" novalidate>
+    <label>Your name<input name="name" autocomplete="name" required></label>
+    <label>Email address<input name="email" type="email" autocomplete="email" required></label>
+    <label>Phone or WhatsApp<input name="phone" type="tel" autocomplete="tel"></label>
+    <label>What do you need?
+     <select name="service">
+      <option>Website</option>
+      <option>AI WhatsApp automation</option>
+      <option>AI voice receptionist</option>
+      <option>Not sure yet</option>
+     </select>
+    </label>
+    <label>Tell us about your business<textarea name="msg"></textarea></label>
+    <button class="btn" type="submit">Send message</button>
+    <p class="note" id="note" role="status">We reply within one business day.</p>
+   </form>
+  </div>
+ </section>
+</main>
 
-      <div class="hero__scroll-hint" aria-hidden="true">
-        <div class="scroll-line"></div>
-      </div>
-    </section>
+<footer>
+ <div class="wrap">
+  <span>© Lumens Point. Serving India and the United States.</span>
+  <a href="mailto:Lumenspoint@gmail.com">Lumenspoint@gmail.com</a>
+ </div>
+</footer>
 
-    <div class="divider-angle divider-angle--to-surface" aria-hidden="true">
-      <svg viewBox="0 0 1440 80" fill="none" xmlns="http://www.w3.org/2000/svg" preserveAspectRatio="none">
-        <path d="M0 80L1440 0V80H0Z" fill="#0D1117" />
-        <path d="M0 80L1440 0" stroke="url(#divGrad1)" stroke-width="2" />
-        <defs>
-          <linearGradient id="divGrad1" x1="0%" y1="100%" x2="100%" y2="0%">
-            <stop offset="0%" stop-color="#22D3EE" stop-opacity="0.6" />
-            <stop offset="100%" stop-color="#8B5CF6" stop-opacity="0" />
-          </linearGradient>
-        </defs>
-      </svg>
-    </div>
-
-    <section class="services section" id="services" aria-labelledby="services-heading">
-      <div class="container">
-        <div class="section-label reveal-item">What We Build</div>
-        <h2 class="section-heading reveal-item" id="services-heading">
-          Three offerings. One&nbsp;seamless&nbsp;experience.
-        </h2>
-        <p class="section-sub reveal-item">
-          Every service is built for one outcome: more revenue captured automatically, with less work on your end.
-        </p>
-
-        <div class="services__grid">
-
-          <article class="service-card reveal-item" aria-labelledby="svc-web-heading">
-            <div class="service-card__icon" aria-hidden="true">
-              <svg width="28" height="28" viewBox="0 0 28 28" fill="none" xmlns="http://www.w3.org/2000/svg">
-                <rect x="3" y="4" width="22" height="16" rx="2.5" stroke="#22D3EE" stroke-width="1.6"/>
-                <path d="M8 24h12M14 20v4" stroke="#22D3EE" stroke-width="1.6" stroke-linecap="round"/>
-                <path d="M7 10h2.5M7 13.5h7M7 7h14" stroke="#22D3EE" stroke-width="1.3" stroke-linecap="round" opacity=".6"/>
-              </svg>
-            </div>
-            <h3 class="service-card__title" id="svc-web-heading">Premium Business Websites</h3>
-            <p class="service-card__desc">
-              Fast, polished, conversion-focused websites that establish credibility and turn visitors into booked appointments or qualified enquiries.
-            </p>
-            <ul class="service-card__bullets" aria-label="Website service benefits">
-              <li>
-                <span class="bullet-check" aria-hidden="true">✦</span>
-                Designed to convert — not just to look good
-              </li>
-              <li>
-                <span class="bullet-check" aria-hidden="true">✦</span>
-                Mobile-first, SEO-optimised from day one
-              </li>
-              <li>
-                <span class="bullet-check" aria-hidden="true">✦</span>
-                Fast handoff — typically live in under 2 weeks
-              </li>
-            </ul>
-          </article>
-
-          <article class="service-card service-card--featured reveal-item" aria-labelledby="svc-wa-heading">
-            <div class="service-card__badge">Most Popular</div>
-            <div class="service-card__icon" aria-hidden="true">
-              <svg width="28" height="28" viewBox="0 0 28 28" fill="none" xmlns="http://www.w3.org/2000/svg">
-                <path d="M14 3C8.477 3 4 7.477 4 13c0 1.9.524 3.676 1.44 5.19L4 24l5.96-1.41A9.96 9.96 0 0014 23c5.523 0 10-4.477 10-10S19.523 3 14 3z" stroke="#8B5CF6" stroke-width="1.6" stroke-linejoin="round"/>
-                <path d="M10 11.5c0-.28.22-.5.5-.5h7c.28 0 .5.22.5.5v0c0 .28-.22.5-.5.5h-7a.5.5 0 01-.5-.5v0zM10 15c0-.28.22-.5.5-.5h4c.28 0 .5.22.5.5v0c0 .28-.22.5-.5.5h-4a.5.5 0 01-.5-.5v0z" fill="#8B5CF6" opacity=".8"/>
-              </svg>
-            </div>
-            <h3 class="service-card__title" id="svc-wa-heading">AI WhatsApp Automation</h3>
-            <p class="service-card__desc">
-              An intelligent WhatsApp agent that handles inbound messages 24/7 — qualifying leads, answering FAQs, and booking appointments automatically.
-            </p>
-            <ul class="service-card__bullets" aria-label="WhatsApp automation benefits">
-              <li>
-                <span class="bullet-check" aria-hidden="true">✦</span>
-                Instant responses around the clock — no staff required
-              </li>
-              <li>
-                <span class="bullet-check" aria-hidden="true">✦</span>
-                Captures and qualifies leads before they go cold
-              </li>
-              <li>
-                <span class="bullet-check" aria-hidden="true">✦</span>
-                Integrated with your calendar and CRM
-              </li>
-            </ul>
-          </article>
-
-          <article class="service-card reveal-item" aria-labelledby="svc-voice-heading">
-            <div class="service-card__icon" aria-hidden="true">
-              <svg width="28" height="28" viewBox="0 0 28 28" fill="none" xmlns="http://www.w3.org/2000/svg">
-                <path d="M9.5 4A5.5 5.5 0 015 9.5C5 17.508 10.492 23 18.5 23A5.5 5.5 0 0024 17.5v-1.618a1 1 0 00-.553-.894l-3.618-1.81a1 1 0 00-1.302.295l-1.156 1.66a.75.75 0 01-.917.25c-2.065-.98-3.857-2.772-4.836-4.837a.75.75 0 01.25-.917l1.66-1.156a1 1 0 00.294-1.302L12.012 4.553A1 1 0 0011.118 4H9.5z" stroke="#22D3EE" stroke-width="1.6" stroke-linejoin="round"/>
-              </svg>
-            </div>
-            <h3 class="service-card__title" id="svc-voice-heading">AI Voice Call Automation</h3>
-            <p class="service-card__desc">
-              A lifelike AI receptionist that answers every incoming call — books appointments, responds to common questions, and never puts a patient or client on hold.
-            </p>
-            <ul class="service-card__bullets" aria-label="Voice automation benefits">
-              <li>
-                <span class="bullet-check" aria-hidden="true">✦</span>
-                Live calendar integration — books real slots in real time
-              </li>
-              <li>
-                <span class="bullet-check" aria-hidden="true">✦</span>
-                Handles FAQs, hours, directions, and more
-              </li>
-              <li>
-                <span class="bullet-check" aria-hidden="true">✦</span>
-                Zero missed calls, zero hold music, zero frustration
-              </li>
-            </ul>
-          </article>
-
-        </div>
-      </div>
-    </section>
-
-    <div class="divider-angle divider-angle--to-base" aria-hidden="true">
-      <svg viewBox="0 0 1440 80" fill="none" xmlns="http://www.w3.org/2000/svg" preserveAspectRatio="none">
-        <path d="M0 0L1440 80V0H0Z" fill="#0D1117" />
-        <path d="M0 0L1440 80" stroke="url(#divGrad2)" stroke-width="2" />
-        <defs>
-          <linearGradient id="divGrad2" x1="0%" y1="0%" x2="100%" y2="100%">
-            <stop offset="0%" stop-color="#8B5CF6" stop-opacity="0.6" />
-            <stop offset="100%" stop-color="#22D3EE" stop-opacity="0" />
-          </linearGradient>
-        </defs>
-      </svg>
-    </div>
-
-    <section class="process section" id="process" aria-labelledby="process-heading">
-      <div class="container">
-        <div class="section-label reveal-item">How It Works</div>
-        <h2 class="section-heading reveal-item" id="process-heading">
-          From first call to live&nbsp;automation — in&nbsp;days, not months.
-        </h2>
-
-        <div class="process__steps">
-
-          <div class="process-step reveal-item">
-            <div class="step-number" aria-hidden="true">01</div>
-            <div class="step-body">
-              <h3 class="step-title">Discovery Call</h3>
-              <p class="step-desc">We learn your business, your current workflow, and exactly where revenue is being lost — calls, messages, or follow-up gaps.</p>
-            </div>
-          </div>
-
-          <div class="process-connector" aria-hidden="true"></div>
-
-          <div class="process-step reveal-item">
-            <div class="step-number" aria-hidden="true">02</div>
-            <div class="step-body">
-              <h3 class="step-title">Build &amp; Integrate</h3>
-              <p class="step-desc">We configure and test your AI agent or website against your real systems — calendar, messaging, phone — before anything goes live.</p>
-            </div>
-          </div>
-
-          <div class="process-connector" aria-hidden="true"></div>
-
-          <div class="process-step reveal-item">
-            <div class="step-number" aria-hidden="true">03</div>
-            <div class="step-body">
-              <h3 class="step-title">Launch</h3>
-              <p class="step-desc">We go live with a phased rollout and stay on-call during the first week to make sure everything runs exactly as expected.</p>
-            </div>
-          </div>
-
-          <div class="process-connector" aria-hidden="true"></div>
-
-          <div class="process-step reveal-item">
-            <div class="step-number" aria-hidden="true">04</div>
-            <div class="step-body">
-              <h3 class="step-title">Ongoing Support</h3>
-              <p class="step-desc">We monitor, refine, and improve your automation on an ongoing basis — so performance compounds over time, not stagnates.</p>
-            </div>
-          </div>
-
-        </div>
-      </div>
-    </section>
-
-    <section class="why-us section" id="why-us" aria-labelledby="why-heading">
-      <div class="container">
-        <div class="section-label reveal-item">Why Lumens Point</div>
-        <h2 class="section-heading reveal-item" id="why-heading">
-          Built for real businesses.<br />Proven in real&nbsp;environments.
-        </h2>
-
-        <div class="why-us__grid">
-
-          <div class="why-card reveal-item">
-            <div class="why-card__icon" aria-hidden="true">
-              <svg width="22" height="22" viewBox="0 0 22 22" fill="none">
-                <path d="M11 2L3 6v5c0 5 3.6 9.3 8 10.3C15.4 20.3 19 16 19 11V6L11 2z" stroke="#22D3EE" stroke-width="1.5" stroke-linejoin="round"/>
-                <path d="M7.5 11l2.5 2.5L15 8.5" stroke="#22D3EE" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
-              </svg>
-            </div>
-            <h3 class="why-card__title">Battle-tested in production</h3>
-            <p class="why-card__desc">Our AI voice agent isn't a prototype — it's live at a real clinic, handling real patient calls every day. That's our bar for "ready to ship."</p>
-          </div>
-
-          <div class="why-card reveal-item">
-            <div class="why-card__icon" aria-hidden="true">
-              <svg width="22" height="22" viewBox="0 0 22 22" fill="none">
-                <circle cx="11" cy="11" r="9" stroke="#8B5CF6" stroke-width="1.5"/>
-                <path d="M11 6v5l3 3" stroke="#8B5CF6" stroke-width="1.5" stroke-linecap="round"/>
-              </svg>
-            </div>
-            <h3 class="why-card__title">Fast, predictable delivery</h3>
-            <p class="why-card__desc">Most projects go live in days — not months. We work fast, communicate clearly, and don't let builds drag on while your business waits.</p>
-          </div>
-
-          <div class="why-card reveal-item">
-            <div class="why-card__icon" aria-hidden="true">
-              <svg width="22" height="22" viewBox="0 0 22 22" fill="none">
-                <path d="M4 17c0-3 2-5 5-5h4c3 0 5 2 5 5" stroke="#22D3EE" stroke-width="1.5" stroke-linecap="round"/>
-                <circle cx="11" cy="8" r="4" stroke="#22D3EE" stroke-width="1.5"/>
-              </svg>
-            </div>
-            <h3 class="why-card__title">Ongoing support, always included</h3>
-            <p class="why-card__desc">We don't deliver and disappear. Every engagement includes ongoing monitoring, updates, and refinements — your automation keeps improving.</p>
-          </div>
-
-          <div class="why-card reveal-item">
-            <div class="why-card__icon" aria-hidden="true">
-              <svg width="22" height="22" viewBox="0 0 22 22" fill="none">
-                <circle cx="11" cy="11" r="9" stroke="#8B5CF6" stroke-width="1.5"/>
-                <path d="M6 11c1.2-2.4 3-4 5-4s3.8 1.6 5 4c-1.2 2.4-3 4-5 4s-3.8-1.6-5-4z" stroke="#8B5CF6" stroke-width="1.5"/>
-                <circle cx="11" cy="11" r="2" fill="#8B5CF6" opacity=".6"/>
-              </svg>
-            </div>
-            <h3 class="why-card__title">India &amp; US — one team, both markets</h3>
-            <p class="why-card__desc">We understand the regulatory, cultural, and communication nuances of both markets. Whether you're in Mumbai or Miami, we've got the context.</p>
-          </div>
-
-        </div>
-      </div>
-    </section>
-
-    <div class="divider-angle divider-angle--to-surface" aria-hidden="true">
-      <svg viewBox="0 0 1440 80" fill="none" xmlns="http://www.w3.org/2000/svg" preserveAspectRatio="none">
-        <path d="M0 80L1440 0V80H0Z" fill="#0D1117" />
-        <path d="M0 80L1440 0" stroke="url(#divGrad5)" stroke-width="2" />
-        <defs>
-          <linearGradient id="divGrad5" x1="0%" y1="100%" x2="100%" y2="0%">
-            <stop offset="0%" stop-color="#22D3EE" stop-opacity="0.6" />
-            <stop offset="100%" stop-color="#8B5CF6" stop-opacity="0" />
-          </linearGradient>
-        </defs>
-      </svg>
-    </div>
-
-    <section class="about section" id="about" aria-labelledby="about-heading">
-      <div class="container">
-        <div class="about__inner reveal-item">
-          <div class="section-label">About Lumens Point</div>
-          <h2 class="section-heading" id="about-heading">
-            Lean by design.<br />Personal by&nbsp;choice.
-          </h2>
-          <div class="about__body">
-            <p>
-              Lumens Point is a founder-led digital agency specialising in AI-driven automation and conversion-focused web design. We're not a large agency with account managers between you and the work — the people building your product are the same people you speak to. That means faster decisions, tighter feedback loops, and a level of accountability that larger firms simply can't match. We work exclusively with small-to-mid businesses in India and the US who understand that the right technology, implemented thoughtfully, doesn't just save time — it fundamentally changes what's possible for their business.
-            </p>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <div class="divider-angle divider-angle--to-base" aria-hidden="true">
-      <svg viewBox="0 0 1440 80" fill="none" xmlns="http://www.w3.org/2000/svg" preserveAspectRatio="none">
-        <path d="M0 0L1440 80V0H0Z" fill="#0D1117" />
-        <path d="M0 0L1440 80" stroke="url(#divGrad6)" stroke-width="2" />
-        <defs>
-          <linearGradient id="divGrad6" x1="0%" y1="0%" x2="100%" y2="100%">
-            <stop offset="0%" stop-color="#8B5CF6" stop-opacity="0.6" />
-            <stop offset="100%" stop-color="#22D3EE" stop-opacity="0" />
-          </linearGradient>
-        </defs>
-      </svg>
-    </div>
-
-    <section class="contact section" id="contact" aria-labelledby="contact-heading">
-      <div class="container">
-        <div class="section-label reveal-item">Get in Touch</div>
-        <h2 class="section-heading reveal-item" id="contact-heading">
-          Ready to automate&nbsp;your<br />front&nbsp;desk?
-        </h2>
-        <p class="section-sub reveal-item">
-          Book a free 30-minute consult. No sales pitch — just an honest look at what automation can do for your business.
-        </p>
-
-        <div class="contact__layout">
-          <div class="contact__info reveal-item">
-            <div class="contact-info-block">
-              <div class="contact-info-label">Email us directly</div>
-              <a href="mailto:Lumenspoint@gmail.com" class="contact-email" aria-label="Send email to Lumens point">
-                Lumenspoint@gmail.com
-              </a>
-            </div>
-            <div class="contact-info-block">
-              <div class="contact-info-label">WhatsApp / Phone</div>
-              <span class="contact-phone">+91-8591075068</span>
-            </div>
-            <div class="contact-info-block">
-              <div class="contact-info-label">Serving</div>
-              <span class="contact-serving">India &amp; United States</span>
-            </div>
-          </div>
-
-          <form
-            class="contact-form reveal-item"
-            id="contact-form"
-            action="mailto:Lumenspoint@gmail.com"
-            method="post"
-            enctype="text/plain"
-            aria-label="Contact form"
-            novalidate
-          >
-            <div class="form-group">
-              <label for="contact-name" class="form-label">Your Name</label>
-              <input
-                type="text"
-                id="contact-name"
-                name="name"
-                class="form-input"
-                placeholder="e.g. Dr. Priya Sharma"
-                required
-                autocomplete="name"
-              />
-            </div>
-            <div class="form-group">
-              <label for="contact-email" class="form-label">Email Address</label>
-              <input
-                type="email"
-                id="contact-email"
-                name="email"
-                class="form-input"
-                placeholder="you@yourpractice.com"
-                required
-                autocomplete="email"
-              />
-            </div>
-            <div class="form-group">
-              <label for="contact-message" class="form-label">Tell us about your business</label>
-              <textarea
-                id="contact-message"
-                name="message"
-                class="form-input form-textarea"
-                rows="5"
-                placeholder="What type of business do you run? What's your biggest challenge with missed calls or leads?"
-                required
-              ></textarea>
-            </div>
-            <button type="submit" class="btn btn--primary btn--lg btn--full" id="contact-submit">
-              Send Message
-              <span class="btn-arrow" aria-hidden="true">→</span>
-            </button>
-            <p class="form-disclaimer">We'll reply within one business day.</p>
-          </form>
-        </div>
-      </div>
-    </section>
-  </main>
-
-  <footer class="footer" role="contentinfo">
-    <div class="container footer__inner">
-      <div class="footer__top">
-        <a href="#hero" class="navbar__logo footer__logo" aria-label="Lumens Point Home">
-          <span class="logo-icon" aria-hidden="true">
-            <svg width="28" height="28" viewBox="0 0 28 28" fill="none" xmlns="http://www.w3.org/2000/svg">
-              <circle cx="14" cy="14" r="13" stroke="url(#flg1)" stroke-width="1.5"/>
-              <circle cx="14" cy="14" r="6" fill="url(#flg2)" opacity="0.9"/>
-              <circle cx="14" cy="14" r="2.5" fill="#fff"/>
-              <defs>
-                <linearGradient id="flg1" x1="0" y1="0" x2="28" y2="28" gradientUnits="userSpaceOnUse">
-                  <stop stop-color="#22D3EE"/>
-                  <stop offset="1" stop-color="#8B5CF6"/>
-                </linearGradient>
-                <linearGradient id="flg2" x1="8" y1="8" x2="20" y2="20" gradientUnits="userSpaceOnUse">
-                  <stop stop-color="#06B6D4"/>
-                  <stop offset="1" stop-color="#8B5CF6"/>
-                </linearGradient>
-              </defs>
-            </svg>
-          </span>
-          <span class="logo-text">Lumens<span class="logo-accent">point</span></span>
-        </a>
-        <nav class="footer__nav" aria-label="Footer navigation">
-          <a href="#services" class="footer-link">Services</a>
-          <a href="#process" class="footer-link">Process</a>
-          <a href="#about" class="footer-link">About</a>
-          <a href="#contact" class="footer-link">Contact</a>
-        </nav>
-      </div>
-      <div class="footer__bottom">
-        <div class="footer__bottom-left">
-          <span>&copy; <span id="current-year"></span> Lumens Point. All rights reserved.</span>
-          <span class="footer__markets">Serving India &amp; United States</span>
-        </div>
-        <div class="footer__bottom-right">
-          <a href="mailto:Lumenspoint@gmail.com" class="footer-link">Lumenspoint@gmail.com</a>
-        </div>
-      </div>
-    </div>
-  </footer>
-
-  <script src="hero-3d.js"></script>
-  <script src="main.js"></script>
+<script>
+document.getElementById('lead').addEventListener('submit',function(e){
+ e.preventDefault();
+ var f=e.target,n=document.getElementById('note');
+ if(!f.name.value.trim()||!/^\S+@\S+\.\S+$/.test(f.email.value)){n.textContent='Please enter your name and a valid email address.';return}
+ var body='Name: '+f.name.value+'\nEmail: '+f.email.value+'\nPhone: '+f.phone.value+'\nService: '+f.service.value+'\n\n'+f.msg.value;
+ window.location.href='mailto:Lumenspoint@gmail.com?subject='+encodeURIComponent('New enquiry from '+f.name.value)+'&body='+encodeURIComponent(body);
+ n.textContent='Your email app should open with the message ready to send.';
+});
+</script>
+<script>
+(function(){
+ var nav=document.getElementById('nav'),b=nav.querySelector('.burger'),all=nav.querySelectorAll('.links a'),tabs=nav.querySelectorAll('.links a:not(.mcta)');
+ b.addEventListener('click',function(){var o=nav.classList.toggle('open');b.setAttribute('aria-expanded',o)});
+ all.forEach(function(a){a.addEventListener('click',function(){nav.classList.remove('open');b.setAttribute('aria-expanded','false')})});
+ function st(){nav.classList.toggle('stuck',window.scrollY>8);var c=document.getElementById('contact').getBoundingClientRect();nav.classList.toggle('dark',c.top<50&&c.bottom>50);if(window.scrollY<200)tabs.forEach(function(a){a.classList.remove('on')})}
+ st();window.addEventListener('scroll',st,{passive:true});
+ var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting&&window.scrollY>=200)tabs.forEach(function(a){a.classList.toggle('on',a.getAttribute('href')==='#'+e.target.id)})})},{rootMargin:'-40% 0px -55% 0px'});
+ ['services','process','about','contact'].forEach(function(i){var el=document.getElementById(i);if(el)io.observe(el)});
+})();
+</script>
 </body>
 </html>
